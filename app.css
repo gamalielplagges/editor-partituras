@@ -69,7 +69,7 @@ dialog{border:0;border-radius:24px;padding:24px;width:min(560px,calc(100vw - 32p
 .placa h1{font-size:40px;line-height:40px;margin:24px 0 0}
 .placa form{display:grid;gap:16px;width:100%;margin-top:24px}
 .placa label{font-weight:700;font-size:20px;margin-bottom:-8px}
-.placa input{height:56px;border:0;border-radius:16px;background:var(--v2);box-shadow:var(--filo2);color:var(--tinta);font-size:28px;text-align:center;letter-spacing:.2em}
+.placa input{height:56px;border:0;border-radius:16px;background:var(--v2);box-shadow:var(--filo2);color:var(--tinta);font-size:24px;text-align:center;letter-spacing:.08em}
 .placa button{background:var(--oro);color:var(--sobre-oro)}
 .placa button:disabled{opacity:.7}
 #k-mal{min-height:24px;margin:8px 0 0}

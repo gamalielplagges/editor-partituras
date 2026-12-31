@@ -1,6 +1,6 @@
 // Todo el contenido está cifrado en c/ (AES-GCM). La llave sale de la contraseña con PBKDF2 y solo se recuerda mientras la app esté abierta.
 {
-const SAL='2fcb1647e8a726058711859bd8fb6b70',VUELTAS=1500000,$=i=>document.getElementById(i);let llave=null;const urls=new Map();
+const SAL='1994fd12ef23ac4885bb061adcefd724',VUELTAS=1500000,$=i=>document.getElementById(i);let llave=null;const urls=new Map();
 const aBytes=h=>Uint8Array.from(h.match(/../g),x=>parseInt(x,16)),nom=f=>f.replaceAll('/','-');
 const traer=async f=>{const r=await fetch(`c/${nom(f)}.bin`);if(!r.ok)throw Error(f);return r.arrayBuffer()};
 const abrir=(b,f,k=llave)=>crypto.subtle.decrypt({name:'AES-GCM',iv:b.slice(0,12),additionalData:new TextEncoder().encode(nom(f))},k,b.slice(12));
