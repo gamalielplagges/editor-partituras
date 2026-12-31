@@ -32,8 +32,7 @@ nav,#panel{background:var(--v3);box-shadow:var(--filo),var(--sombra);-webkit-bac
 #lista>*{max-width:976px;margin-inline:auto}#lista header{margin-bottom:24px}#lista header h1{font-size:40px;line-height:40px}#lista header p{max-width:56ch;margin:8px 0 0;color:var(--suave)}
 #lista section{padding:24px clamp(16px,4vw,40px) 16px;margin-bottom:24px}#lista h2{font-size:24px;line-height:32px}
 ol,ul{list-style:none;margin:8px 0 0;padding:0}#lista ol{columns:2;column-gap:40px}#lista li{break-inside:avoid;border-bottom:1px solid var(--raya)}
-#lista li button{display:grid;grid-template-columns:32px 1fr auto;align-items:center;gap:8px;width:100%;min-height:64px;padding:8px 0;background:none;box-shadow:none;border-radius:8px;text-align:left;font-weight:500;font-size:18px;line-height:24px}#lista li button:active{background:var(--v2)}
-#l-futuros li button{grid-template-columns:0 1fr auto;column-gap:0}
+#lista li button{display:grid;grid-template-columns:40px 1fr auto;align-items:center;gap:8px;width:100%;min-height:64px;padding:8px 0;background:none;box-shadow:none;border-radius:8px;text-align:left;font-weight:500;font-size:18px;line-height:24px}#lista li button:active{background:var(--v2)}
 #lista li b{font:800 24px/24px Alegreya,Georgia,serif;color:var(--oro)}#lista small{display:block;font-size:15px;font-weight:400;color:var(--suave)}#lista em{font:700 14px/24px "Alegreya Sans",sans-serif;color:var(--sobre-oro);background:var(--oro);border-radius:8px;padding:0 8px}#lista em:empty{display:none}
 @media(max-width:640px){#lista ol{columns:1}}
 /* editor: la partitura ocupa toda la pantalla y pasa por debajo de las placas; app.js pone --a y --b, lo que tapan arriba y abajo */
@@ -84,3 +83,4 @@ button.oro,.boton.oro{background:var(--oro);color:var(--sobre-oro)}#ap-todo{marg
 #v-caja{display:grid;grid-template-columns:48px 1fr 48px;gap:4px;align-items:center}#v-caja p{grid-column:1/-1;display:flex;gap:4px;align-items:center;margin:0;font-size:16px;line-height:24px}#v-dice{flex:1;padding-left:8px;font-weight:700}#v-caja p button{font-size:15px;padding:0 12px;min-height:44px}#v-menos,#v-mas{font-size:24px;padding:0}
 #v-rango{width:100%;height:48px;margin:0;accent-color:var(--oro);touch-action:pan-y}.chico button{line-height:16px}#vel[aria-expanded=true]{background:var(--oro);color:var(--sobre-oro)}
 #busca{display:block;width:100%;max-width:480px;min-height:48px;margin-top:16px;padding:0 16px;border:0;border-radius:16px;font:400 17px/24px "Alegreya Sans",Verdana,sans-serif;color:var(--tinta);background:var(--v2);box-shadow:var(--filo2);-webkit-appearance:none;appearance:none}#busca::placeholder{color:var(--suave);opacity:1}#nada{color:var(--suave)}
+#cuales{display:flex;gap:8px;margin-top:8px}#cuales button{padding:0 16px}
