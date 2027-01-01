@@ -1,5 +1,5 @@
 /*version*/
-{const V='866d9e05',u=new URL(location.href),sw=navigator.serviceWorker,$=i=>document.getElementById(i);
+{const V='7aeb6b0d',u=new URL(location.href),sw=navigator.serviceWorker,$=i=>document.getElementById(i);
  if(document.documentElement.dataset.v!==V){if(u.searchParams.get('v')!==V){u.searchParams.set('v',V);location.replace(u)}}
  else if(u.searchParams.has('v')){u.searchParams.delete('v');history.replaceState(history.state,'',u)}
  if(sw){let habia=!!sw.controller,espera;
