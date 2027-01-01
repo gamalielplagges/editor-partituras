@@ -1,3 +1,13 @@
+/*version*/
+{const V='ab33a0e7',u=new URL(location.href),sw=navigator.serviceWorker,$=i=>document.getElementById(i);
+ if(document.documentElement.dataset.v!==V){if(u.searchParams.get('v')!==V){u.searchParams.set('v',V);location.replace(u)}}
+ else if(u.searchParams.has('v')){u.searchParams.delete('v');history.replaceState(history.state,'',u)}
+ if(sw){let habia=!!sw.controller,espera;
+  const libre=()=>$('editor').hidden&&!($('k-clave')?.offsetParent&&$('k-clave').value)&&!$('busca').value&&!document.querySelector('dialog[open]'),probar=()=>{if(libre()){clearInterval(espera);location.reload()}};
+  sw.addEventListener('controllerchange',()=>{if(!habia){habia=true;return}if(!espera){espera=setInterval(probar,3000)}});
+  const buscar=()=>{if(!document.hidden)sw.getRegistration().then(r=>r?.update()).catch(()=>{})};
+  document.addEventListener('visibilitychange',buscar);addEventListener('pageshow',e=>{if(e.persisted)buscar()})}}
+/*fin version*/
 // Editor de partituras del coro. Cada hoja es una imagen fija más las piezas de música (cabezas, plicas, signos) en SVG.
 {
 const $=i=>document.getElementById(i),NAT=[0,2,4,5,7,9,11],NOM=['Do','Re','Mi','Fa','Sol','La','Si'],VOZ=['Soprano','Contralto','Tenor','Bajo'],VL='SCTB',BASE={G:30,F:18,G8:23},PAN=[-.3,-.5,.5,.3];
